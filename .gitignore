@@ -11,6 +11,7 @@ Mvnm.cmd
 /logs
 **/logs/
 
+*.~vsdx
 
 ### STS ###
 .apt_generated

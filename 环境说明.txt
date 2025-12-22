@@ -7,7 +7,7 @@ maven:3.6.1
 
 前端项目在：CourseArrange\UI\coursearrange
 
-安装nvm。通过nvm安装node 16.20.0（会附带npm）
+安装nvm。通过nvm安装node 16.20.0（会附带npm）    
 
 打开项目进入前端项目CourseArrange\UI\coursearrange下执行“npm install”安装前端框架所需依赖
 npm run dev 跑起页面 : http://localhost:8081
